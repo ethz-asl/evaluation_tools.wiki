@@ -15,10 +15,10 @@ Calibration files should be checked in here in the calibration folder, and struc
 Each experiment is defined in a YAML file and stored in the experiments folder, see here: https://github.com/ethz-asl/evaluation_tools/blob/master/experiments/vio_benchmark_euroc.yaml
 
 An experiment defines:
-### The executable to be run,
-### the calibration file(s),
-### the runtime parameters,
-### the post-processing scripts to be run.
+* The executable to be run,
+* the calibration file(s),
+* the runtime parameters,
+* the post-processing scripts to be run.
 
 ## run_experiments.py
 https://github.com/ethz-asl/evaluation_tools/blob/master/python/run_experiment.py
