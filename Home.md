@@ -6,7 +6,7 @@ The purpose of this repository is to provide a generic framework for evaluation.
 
 ## Experiments
 Experiments are the basic building blocks of the evaluation framework.
-Each experiment is defined in a YAML file and stored in the experiments folder, see here: https://github.com/ethz-asl/evaluation_tools/blob/master/experiments/vio_benchmark_euroc.yaml
+Each experiment is defined in a YAML file and stored in the experiments folder, see here: https://github.com/ethz-asl/evaluation_tools/blob/master/experiments/sample_experiment.yaml
 
 An experiment defines:
 * the executable to be run,
