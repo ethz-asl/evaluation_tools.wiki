@@ -21,7 +21,7 @@ Dataset name, i.e. the basename of the bag path without the '.bag' extension. Th
 ### `<JOB_DIR>`
 Path of the job.
 
-See [[Job structure]]
+See [[Running an experiment]]
 
 ### `<DATASET_LOG_DIR>`
 Suggested output folder for dataset-specific data, i.e. primarily output data from the estimator. This will be equal to `<JOB_DIR>/estimator_output_<DATASET_NAME>`.
