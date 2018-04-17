@@ -17,6 +17,8 @@ datasets:
   - name: MH_02_easy
   - name: MH_03_medium
 
+localization_map: my_awesome_map
+
 console_commands:
   - load --map_folder <OUTPUT_MAP_FOLDER> --map_key <OUTPUT_MAP_KEY>
   - rtl
