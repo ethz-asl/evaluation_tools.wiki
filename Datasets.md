@@ -18,19 +18,27 @@ A `datasets.yaml` can be provided in one of the following locations:
   url: http://robotics.ethz.ch/~asl-datasets/maplab/evaluation_datasets/MH_01_easy.tar.gz
   file_name: MH_01_easy/MH_01_easy.bag
 - name: MH_02_easy
-  url: http://robotics.ethz.ch/~asl-datasets/maplab/evaluation_datasets/MH_02_easy.tar.gz
-  file_name: MH_02_easy/MH_02_easy.bag
+  file_name: MH_02_easy.bag
+  dir: /data/asl-datasets/maplab/evaluation_datasets/
+  copy_file: false
+- name: MH_03_medium
+  file_name: MH_03_medium.bag
+  dir: /data/asl-datasets/maplab/evaluation_datasets/
+  copy_file: true
 ```
-
 ## Description
-### name
-Defines the name of the dataset. This is used from the experiments yaml to refer to this dataset.
+The `name` tag defines its name. This is used from the experiments yaml to refer to this dataset.
 
-### dir
-Defines the location of the dataset bag on disk.
+The usage of the other tags depends on the type. One of `dir` or `url` needs to be defined to specify the type.
 
-### url
-Remote location of the file. Can be a bag file or a tar.gz file.
+### dir type
+A dir type dataset entry will obtain the dataset from the local file system.
 
-### file_name
-Location of the bag file inside the tar.gz for the `url` option.
+In the standard case, the dataset bag is taken from `<dir>/<name>`. If `file_name` is specified, then the bag file path is given by `<dir>/<name>/<file_name>`.
+
+By default, the dataset is copied to the local datasets folder (where the `dataset.yaml` is located in). This only works if the path `<dir>/<name>` is a file and not a folder. By setting `copy_file` to false, only a symlink to `<dir>/<name>` is created within the local datasets folder.
+
+### url type
+A url type dataset entry will obtain the dataset from a remote server.
+
+The name in `url` refers to the link of a `.tar.gz` file. This will be downloaded an extracted in the local datasets folder (the folder with the `datasets.yaml`). The `file_name` tag indicates the relative location of the bag file within the archive.
